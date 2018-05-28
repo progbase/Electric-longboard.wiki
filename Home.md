@@ -6,7 +6,7 @@ _Build on Arduino Mega and Arduino Nano V3_
 * Список апаратного забезпечення, схеми
 * Розроблені програмні компоненти
 * Збірка проекту та кроки збірки
-* Мануал по використанню продукту
+* [Мануал по використанню продукту](https://github.com/progbase/Electric-longboard/wiki/%D0%9C%D0%B0%D0%BD%D1%83%D0%B0%D0%BB)
 
 ***
 
